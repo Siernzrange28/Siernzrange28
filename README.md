@@ -1,6 +1,6 @@
-[![Walking along a dark store shelf an inch tall, past a TV, a running faucet, a small planet and a wall of parts drawers.](media/site.webp)](https://aisle-88691130749.us-central1.run.app)
+[![Walking along a dark store shelf an inch tall, past a TV, a running faucet, a small planet and a wall of parts drawers.](media/site.webp)](https://geo-core.net)
 
-**[What are you looking for?](https://aisle-88691130749.us-central1.run.app)** That's my site. You're an inch tall and everything on the shelf runs.
+**[What are you looking for?](https://geo-core.net)** That's my site. You're an inch tall and everything on the shelf runs.
 
 ## Music
 
@@ -28,9 +28,9 @@
 
 ## Buying the right part
 
-**[Word to part](https://aisle-88691130749.us-central1.run.app/piece.html?p=parts)**: somebody asks for "the rubber thing in the toilet tank". Type it that way, in English or Spanish, and you get the part, what to ask next, and the wrong one people buy. No customer has used it yet.
+**[Word to part](https://geo-core.net/piece.html?p=parts)**: somebody asks for "the rubber thing in the toilet tank". Type it that way, in English or Spanish, and you get the part, what to ask next, and the wrong one people buy. No customer has used it yet.
 
-**[The wrong aerator](https://aisle-88691130749.us-central1.run.app/piece.html?p=aerator)**: the little screen on the end of a faucet. AI read 1,267 public reviews for me and "it doesn't fit" was the top complaint, so I had AI draw a card that finds your size. Nobody has tried it on a real faucet yet.
+**[The wrong aerator](https://geo-core.net/piece.html?p=aerator)**: the little screen on the end of a faucet. AI read 1,267 public reviews for me and "it doesn't fit" was the top complaint, so I had AI draw a card that finds your size. Nobody has tried it on a real faucet yet.
 
 ## Answering once
 
