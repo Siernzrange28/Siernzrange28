@@ -1,24 +1,26 @@
-[![A store aisle in the dark, seen from an inch tall. A TV, a running faucet and a small planet stand on the shelf.](media/aisle.webp)](https://aisle-88691130749.us-central1.run.app)
+[![Walking along a dark store shelf an inch tall, past a TV, a running faucet, a small planet and a wall of parts drawers.](media/site.webp)](https://aisle-88691130749.us-central1.run.app)
 
 **[What are you looking for?](https://aisle-88691130749.us-central1.run.app)** That's my site. You're an inch tall and everything on the shelf runs.
 
 ## Music
 
-**Disc 2** is a player that DJs your own songs. Pick your music folder and press Play. It puts the songs in an order and mixes one into the next on the beat, and you can change any of it while it plays. Your songs stay on your computer. It isn't out yet.
+**Disc 2** is a player that DJs your own songs. Pick your music folder and press Play. It puts the songs in an order and mixes one into the next on the beat, and you can change any of it while it plays. Your songs stay on your computer. It isn't out yet. Here it's mixing beats that Beat Builder made.
+
+![Disc 2 blending one beat into the next, with both waveforms lined up](media/disc-2.webp)
 
 **Beat Builder** writes a beat and shows you each part as it comes in: chords, drums, bass, tune. The notes come from written rules, not a trained model. The piano, strings and guitar are real recordings. It isn't out yet either.
 
-![Beat Builder playing a beat, with a full-screen picture for each part](media/beat-builder.webp)
+<img src="media/beat-builder.webp" width="300" alt="Beat Builder playing a beat: chords, then drums, bass and the tune, each on its own color">
 
 **[Light Show](https://light-show-88691130749.us-central1.run.app)** you can open right now. Play a song near your laptop and the whole screen moves with it. No music on? Press "Use a demo beat". Some looks flash.
 
-[![Light Show moving through five of its looks](media/light-show.webp)](https://light-show-88691130749.us-central1.run.app)
+[![Light Show moving through three of its looks](media/light-show.webp)](https://light-show-88691130749.us-central1.run.app)
 
 ## Running several AI agents
 
-**[Container Map](https://github.com/Siernzrange28/container-map)** is for when you lose track of which agent is waiting for you. Your folders are planets, and when an agent finishes in one, it lights up so you can go check it.
+**Container Map** is for when you lose track of which agent is waiting for you. Your folders are planets, and you can fly to the one that needs you. This is the new version, which isn't out yet. [The first version](https://github.com/Siernzrange28/container-map) is.
 
-[![Flying from the map to a folder drawn as a planet](media/container-map.webp)](https://github.com/Siernzrange28/container-map)
+![The new Container Map: an agent's question on a planet, then the ship leaving the hangar and flying over it](media/container-map.webp)
 
 **[Otherworld](https://github.com/Siernzrange28/otherworld)** puts your agents on your other screen, from all your computers. When one needs you, it turns amber.
 
@@ -36,4 +38,4 @@
 
 ---
 
-AI writes most of the code. I pick the problems, direct it and test it.
+AI writes the code. I pick the problems, direct it and test it.
