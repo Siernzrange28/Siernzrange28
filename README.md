@@ -1,4 +1,4 @@
-[![Walking along a dark store shelf an inch tall, past a TV, a running faucet, a small planet and a wall of parts drawers.](media/site.webp)](https://geo-core.net)
+<a href="https://geo-core.net"><picture><source srcset="media/site.avif" type="image/avif"><img src="media/site.webp" width="100%" alt="Walking along a dark store shelf an inch tall, past a TV, a running faucet, a small planet and a wall of parts drawers."></picture></a>
 
 **[What are you looking for?](https://geo-core.net)** That's my site. You're an inch tall and everything on the shelf runs.
 
@@ -6,25 +6,25 @@
 
 **Disc 2** is a player that DJs your own songs. Pick your music folder and press Play. It puts the songs in an order and mixes one into the next on the beat, and you can change any of it while it plays. Your songs stay on your computer. It isn't out yet. Here it's mixing beats that Beat Builder made.
 
-![Disc 2 blending one beat into the next, with both waveforms lined up](media/disc-2.webp)
+<picture><source srcset="media/disc-2.avif" type="image/avif"><img src="media/disc-2.webp" width="100%" alt="Disc 2 blending one beat into the next, with both waveforms lined up"></picture>
 
 **Beat Builder** writes a beat and shows you each part as it comes in: chords, drums, bass, tune. The notes come from written rules, not a trained model. The piano, strings and guitar are real recordings. It isn't out yet either.
 
-<img src="media/beat-builder.webp" width="300" alt="Beat Builder playing a beat: chords, then drums, bass and the tune, each on its own color">
+<picture><source srcset="media/beat-builder.avif" type="image/avif"><img src="media/beat-builder.webp" width="360" alt="Beat Builder playing a beat: chords, then drums, bass and the tune, each on its own color"></picture>
 
 **[Light Show](https://light-show-88691130749.us-central1.run.app)** you can open right now. Play a song near your laptop and the whole screen moves with it. No music on? Press "Use a demo beat". Some looks flash.
 
-[![Light Show moving through three of its looks](media/light-show.webp)](https://light-show-88691130749.us-central1.run.app)
+<a href="https://light-show-88691130749.us-central1.run.app"><picture><source srcset="media/light-show.avif" type="image/avif"><img src="media/light-show.webp" width="100%" alt="Light Show moving through three of its looks"></picture></a>
 
 ## Running several AI agents
 
 **Container Map** is for when you lose track of which agent is waiting for you. Your folders are planets, and you can fly to the one that needs you. This is the new version, which isn't out yet. [The first version](https://github.com/Siernzrange28/container-map) is.
 
-![The new Container Map: an agent's question on a planet, then the ship leaving the hangar and flying over it](media/container-map.webp)
+<picture><source srcset="media/container-map.avif" type="image/avif"><img src="media/container-map.webp" width="100%" alt="The new Container Map: an agent's question on a planet, then the ship leaving the hangar and flying over it"></picture>
 
 **[Otherworld](https://github.com/Siernzrange28/otherworld)** puts your agents on your other screen, from all your computers. When one needs you, it turns amber.
 
-[![A pixel village at dusk. Every villager is a coding agent. One of them turns amber because it has a question.](media/otherworld.webp)](https://github.com/Siernzrange28/otherworld)
+<a href="https://github.com/Siernzrange28/otherworld"><picture><source srcset="media/otherworld.avif" type="image/avif"><img src="media/otherworld.webp" width="100%" alt="A pixel village by day. Every villager is a coding agent. One of them turns amber because it has a question."></picture></a>
 
 ## Buying the right part
 
